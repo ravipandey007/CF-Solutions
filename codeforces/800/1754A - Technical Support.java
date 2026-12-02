@@ -1,6 +1,5 @@
 
 import java.util.*;
-import java.io.*;
 
 public class Main {
     public static void main(String[] args) {
@@ -12,26 +11,21 @@ public class Main {
             int n = sc.nextInt();
             String s = sc.next();
 
-            int available = 0;
-            boolean valid = true;
+            Stack<Character> st = new Stack<>();
 
-            for(int i = n - 1; i >= 0; i--) {
+            for(char ch : s.toCharArray()) {
 
-                if(s.charAt(i) == 'A') {
-                    available++;
+                if(ch == 'Q') {
+                    st.push(ch);
                 }
                 else {
-                    if(available > 0) {
-                        available--;
-                    }
-                    else {
-                        valid = false;
-                        break;
+                    if(!st.isEmpty()) {
+                        st.pop();
                     }
                 }
             }
 
-            System.out.println(valid ? "Yes" : "No");
+            System.out.println(st.isEmpty() ? "Yes" : "No");
         }
     }
 }
