@@ -1,20 +1,20 @@
 import java.io.*;
-import java.util.*;
 
 public class Main {
-  public static void main(String[] args){
-    Scanner sc = new Scanner(System.in);
-    int n = sc.nextInt();
-    int count = 1;
-    char last = ' ';
-    for(int i = 0; i < n; i++){
-        String t = sc.next();
-        
-        if(t.charAt(0) == last){
-            count++;
-        }
-        last = t.charAt(1);
+  public static void main(String[] args) throws IOException {
+    BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+    int n = Integer.parseInt(br.readLine().trim());
+    String prev = "";
+    int count = 0;
+
+    for (int i = 0; i < n; i++) {
+      String t = br.readLine().trim();
+      if (!t.equals(prev)) {
+        count++;
+        prev = t;
+      }
     }
+
     System.out.println(count);
   }
 }
