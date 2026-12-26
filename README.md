@@ -8,17 +8,17 @@ Codeforces solutions, organized cleanly by rating, topic, contest and difficulty
 
 Synced automatically by SolveBase.
 
-**Total solved: 29**
+**Total solved: 30**
 
 ## Codeforces
 
 Solutions by [ravipandey01925](https://codeforces.com/profile/ravipandey01925), organized by difficulty rating.
 
-**Solved: 29**
+**Solved: 30**
 
 | Difficulty | Solved |
 | --- | --- |
-| [800](./codeforces/800) | 28 |
+| [800](./codeforces/800) | 29 |
 | [1000](./codeforces/1000) | 1 |
 
 
